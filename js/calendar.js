@@ -1,0 +1,1 @@
+import('./main.js').catch(()=>{});document.querySelectorAll('.cal-grid button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.cal-grid button').forEach(x=>x.classList.remove('active'));b.classList.add('active')});
