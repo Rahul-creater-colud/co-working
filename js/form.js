@@ -1,0 +1,1 @@
+import('./main.js').catch(()=>{});document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault(); if(f.checkValidity()){ if(location.pathname.includes('booking-confirm')) location.href='booking-success.html'; else alert('Submitted successfully');}}));

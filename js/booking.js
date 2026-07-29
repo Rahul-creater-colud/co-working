@@ -1,0 +1,1 @@
+import('./main.js').catch(()=>{});document.querySelectorAll('.option').forEach(o=>o.onclick=()=>{document.querySelectorAll('.option').forEach(x=>x.style.outline='');o.style.outline='2px solid #0e3322';const s=document.querySelector('#sum');if(s)s.textContent='$'+Number(o.dataset.price).toFixed(2)});
