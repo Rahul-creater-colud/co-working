@@ -32,5 +32,5 @@ registerForm.addEventListener("submit", (event) => {
   registerMessage.textContent = "Account created successfully! Opening your profile...";
   registerMessage.classList.remove("error");
   registerForm.reset();
-  setTimeout(() => { window.location.href = "../profile/profile.html"; }, 900);
+  setTimeout(() => { window.location.href = "profile.html"; }, 900);
 });

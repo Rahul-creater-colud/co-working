@@ -32,5 +32,5 @@ form.addEventListener("submit", function (event) {
   localStorage.setItem("auraLoggedIn", "true");
   message.classList.remove("error");
   message.textContent = "Login successful! Opening your dashboard...";
-  setTimeout(() => { window.location.href = "../profile/profile.html"; }, 650);
+  setTimeout(() => { window.location.href = "profile.html"; }, 650);
 });
